@@ -1,0 +1,8 @@
+{
+  "name": "vODS",
+  "description": "A comprehensive fitness and diet management platform featuring AI-powered food tracking, workout progression analytics, and social sharing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
